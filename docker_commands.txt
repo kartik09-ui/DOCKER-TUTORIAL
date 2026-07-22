@@ -1,0 +1,7 @@
+Build docker image: docker build -t mlops docker demo .
+Run the container: docker run -p 5000:5000 mlops-docker-demo
+Tag your image: docker tag mlops-docker-demo kartikmalik863/mlops-docker-demo:latest
+Assure that you are logged in : docker login
+Push image to dockerhub: docker push kartikmalik863/mlops-docker-demo:latest
+Pull image from dockerhub : docker pull kartikmalik863/mlops-docker-demo:latest
+run the pulled image : docker run -p 5000:5000 kartikmalik863/mlops-docker-demo:latest
